@@ -1,0 +1,85 @@
+# CAMPAIGN-PLAN.md · Oura Ring Spain · launch-v1
+
+Draft for people. Nothing here is published, sent, bought or approved. Assembled from the three specialist files without adding new facts.
+
+## 1. Campaign idea and key message
+**Idea (one sentence):** "Seis semanas para entender tu propio sueño": a six-week routine with Oura Ring 5 in which nights stop being single scores and become a pattern you can read, with the Oura Membership that unlocks those trends.
+
+**Key message:** Oura Ring 5 plus the Oura Membership helps you see your own sleep, stress and energy patterns over weeks, not just one night. The membership is required for most insights and is an ongoing cost, so the campaign shows what you see with it and without it, and what the first year costs (prices for Spain are illustrative).
+
+## 2. Audience and insight
+Segment: sleep-curious urban professionals aged 28 to 40 in Madrid, Barcelona and Valencia who already know smart rings and are comparing wearables. Message split by phone type (iPhone, Android) is an assumption (illustrative); platform compatibility must be confirmed on ouraring.com before any claim.
+
+Three insights, each with its membership objection and implication:
+1. **"I sleep, but I don't wake up restored."** About half of Spanish adults report non-restorative sleep (SEN, via Infobae/Europa Press, 13 Mar 2026). Objection: a one-off ring should give the same numbers, so why pay a fee on top? Without the membership the app shows only the three daily scores, battery and Explore content; sleep stages, HRV trends and weekly, monthly and yearly trends sit inside the membership (Oura, 13 Oct 2026). Implication: build around understanding sleep over weeks and show the membership screen in every piece.
+2. **"I want a pattern, not another number to worry about."** The target is data-literate; the membership adds personalised insights and long-range trends (Oura, 13 Oct 2026), framed as awareness and "talk to your doctor". Objection: "I can see my sleep for nothing already; I don't want a second recurring bill." Implication: lead consideration content with a "with and without the membership" comparison of the Oura app, using Oura's own public screens.
+3. **"A ring is a commitment, and the January reset is the moment."** The campaign runs six weeks from early January 2027. The Spanish smart-ring market is small but growing: about USD 7.75 million in 2025, with health and sleep the largest segment at roughly 45% (Deep Market Insights, updated Nov 2026; vendor estimate, indicative). Objection: paying for the membership on top feels like double risk. Implication: "first six weeks with the ring" content; state that the membership is needed for most insights and show the first-year cost.
+
+**Honest answer to the objection:** yes, the membership is required for most insights and is an ongoing cost; Samsung Galaxy Ring and Ultrahuman are publicly described as having no mandatory subscription (BRAND.md). The membership buys the interpretation layer and carries over if you change rings (Oura, 13 Oct 2026). First-year cost, all (illustrative, assuming EUR parity with US prices of $399 and $69.99 per year; Oura 13 Oct 2026, TechCrunch 28 May 2026): Ring 5 from EUR 399 plus annual membership EUR 69.99 is about EUR 469 in year one; from year two about EUR 70 per year. Official Spanish prices must replace these before any publication.
+
+## 3. Channel plan and budget split
+Every channel sends people to the same honest comparison page and discloses that the membership is required for most insights. No "free" or "no subscription" wording about Oura. TV, out-of-home and paid influencers making health claims are out of scope.
+
+| Channel | Role | Guardrails |
+|---|---|---|
+| Paid social | Start the "understand your sleep over weeks" idea; short video and carousels showing the membership screen | City and age targeting only; no personal or health data; wellness wording |
+| Search | Answer comparison queries; landing page leads with membership transparency and first-year cost | No superlatives without a named source; competitor names only as search terms |
+| Email/CRM | "First six weeks with the ring" sequence for opted-in people | Opt-in only; unsubscribe in every message; no member data |
+| Retail partners | Partner pages and listings with the same membership-required message | Partner copy approved by the group; partner chosen by a person |
+
+**Budget split** (all EUR and (illustrative); total range 100,000 to 150,000 over six weeks (illustrative); a person chooses the real figure):
+
+| Line | Low case 100,000 | High case 150,000 | Share |
+|---|---|---|---|
+| Paid social | 42,000 | 63,000 | 42% |
+| Search | 28,000 | 42,000 | 28% |
+| Email/CRM | 10,000 | 15,000 | 10% |
+| Retail partners | 14,000 | 21,000 | 14% |
+| Reserve (measurement, reallocation) | 6,000 | 9,000 | 6% |
+
+## 4. Concepts per channel
+Spanish drafts with English gloss; a native speaker must approve final wording.
+- **Paid social.** Video and carousel following one "first six weeks" routine using Oura's public screens (never invented member data). Headline: "Una noche es un dato. Seis semanas son un patrón." Body: "Oura Ring 5 te ayuda a entender tus tendencias de sueño y energía. Necesitas la Membresía Oura para la mayoría de los datos." CTA: "Ver qué incluye y cuánto cuesta el primer año". Disclosure printed on creative and caption.
+- **Search.** Ads and a landing page with two columns, "Con membresía" and "Sin membresía", then the first-year cost. Headline: "Oura Ring 5: qué ves con y sin membresía". Body: "Sin la Membresía Oura solo ves las tres puntuaciones diarias. Con ella, etapas del sueño y tendencias. Año 1 desde unos 469 EUR (illustrative)." CTA: "Comparar y decidir". Disclosure at top of ad and page; no competitor named.
+- **Email/CRM.** Six-week sequence, one thing to look at per week. Subject: "Tu primera semana con Oura: qué mirar y qué esperar". Body: "Las tendencias aparecen con las semanas. La Membresía Oura es necesaria para verlas; aquí tienes lo que incluye y lo que cuesta (illustrative)." CTA: "Ver tu guía de las seis semanas". Disclosure in body and footer; footer carries unsubscribe and "habla con tu médico".
+- **Retail partners.** One card, "Antes de elegir: qué incluye la membresía", beside the ring. Headline: "Oura Ring 5 y su membresía: lo que necesitas saber antes de elegir". Body: "El anillo recoge tus datos de sueño; la Membresía Oura desbloquea la mayoría de los datos y tendencias. Coste del primer año: orientativo (illustrative)." CTA: "Escanea para ver la comparación completa". No savings or price claims without a named source.
+
+Claims pre-check (14 statements checked against BRAND.md section 3): two fixes applied. "Trends appear over weeks" is marked (illustrative) until a person checks Oura's public guidance on timing; the "Sin membresía" label always sits beside the line that the membership is required for most insights. A person must approve every health-related line.
+
+## 5. Six-week calendar (Mondays; week 1 starts 4 January 2027; owners are proposed roles)
+| Week | Dates | Focus | Channels live | Owner |
+|---|---|---|---|---|
+| 1 | 4-10 Jan 2027 | Launch comparison page and idea; set up tracking and audiences | Paid social, search, retail pages | Paid media lead |
+| 2 | 11-17 Jan | Scale what works; first welcome email to opt-in list | Paid social, search, email/CRM, retail | Paid media lead |
+| 3 | 18-24 Jan | "With and without the membership" push; midpoint KPI check | Paid social, search, email/CRM | CRM and content lead |
+| 4 | 25-31 Jan | "First six weeks" email step; retail refresh | Email/CRM, retail, search | CRM and content lead |
+| 5 | 1-7 Feb | Shift weight to best audiences and queries; objection-led creative | Paid social, search, email/CRM | Paid media lead |
+| 6 | 8-14 Feb | Final push; KPI read-out for the human gate | All four | Campaign manager (person) |
+
+Human approvals: health wording and budget allocation before week 1; any change to the split after the week 3 check.
+
+## 6. KPIs (one per channel; targets (illustrative) until real benchmarks exist)
+| Channel | KPI | Formula | Target |
+|---|---|---|---|
+| Paid social | Click-through rate to comparison page | clicks to comparison page / impressions | 0.8% (illustrative) |
+| Search | Add-to-cart rate | add-to-carts / sessions from search | 4% (illustrative) |
+| Email/CRM | Click-to-open rate | unique clicks / unique opens | 12% (illustrative) |
+| Retail partners | Partner-page click-through rate | clicks to purchase or product page / partner page views | 20% (illustrative) |
+
+CPA = spend / purchases can be added at read-out once real data exists; no target set now.
+
+## 7. Risks
+1. Membership objection depresses conversion (rivals publicly described as having no mandatory subscription). Mitigation: lead with the honest with/without comparison and first-year cost.
+2. Claims drift into health wording or unsourced superlatives. Mitigation: a person checks copy against BRAND.md section 3 before anything goes live.
+3. Spanish prices and iPhone/Android compatibility unconfirmed. Mitigation: confirm official prices and compatibility on ouraring.com before publication.
+
+## Sources and assumptions
+- Oura, "Oura Ring: what to know 2026", https://ouraring.com/blog/oura-ring-what-to-know-2026/, 13 Oct 2026 (modified 15 Oct 2026).
+- TechCrunch, "Oura unveils its Ring 5 with a thinner, lighter design starting at $399", https://techcrunch.com/2026/05/28/oura-unveils-its-ring-5-with-a-thinner-lighter-design-starting-at-399/, 28 May 2026.
+- SEN figures via Infobae/Europa Press, https://www.infobae.com/america/agencias/2026/03/13/la-mitad-de-espanoles-duerme-menos-horas-de-las-recomendadas-y-carece-de-un-sueno-reparador/, 13 Mar 2026 (the headline and the 56% figure disagree; use the figures and check the SEN original).
+- Deep Market Insights, https://deepmarketinsights.com/vista/insights/smart-rings-market/spain, updated Nov 2026 (vendor estimate).
+- brand/BRAND.md and briefs/CAMPAIGN-BRIEF.md, group-written, undated.
+- Assumptions (illustrative): EUR prices equal US dollar figures; phone-type message differences; objections are hypotheses to test; all KPI targets, budget shares, calendar dates and owner roles; Spanish copy unchecked by a native speaker.
+- Not found: Spain-specific public data on smart-ring ownership among 28 to 40 professionals.
+
+Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).

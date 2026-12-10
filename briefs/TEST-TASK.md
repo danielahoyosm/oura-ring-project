@@ -3,17 +3,17 @@
 A test only means something if every candidate gets exactly the same task and is judged against the same criteria. Pick ONE of the three jobs in `brand/BRAND.md`, section 4, and shrink it so that one agent can do it in under five minutes.
 
 ## Task (one paragraph, written by the group)
-TODO. Example: "Write a two-week Instagram plan for <brand> in <market>: six posts, each with format, hook, caption of at most 40 words and one KPI. Audience: <...>. Use only facts from brand/BRAND.md."
+Write a one-page audience insight for Oura Ring in Spain (job 1 of BRAND.md), shrunk to this: for sleep-curious professionals aged 28 to 40, give three insights, each with the motivation behind it, the likely objection to paying for the Oura Membership when Samsung Galaxy Ring and Ultrahuman have no subscription, and one implication for the campaign. Use only facts from brand/BRAND.md and public sources you name; mark anything unverified as (illustrative). Maximum 350 words.
 
 ## Inputs the agent may read
 - brand/BRAND.md
-- (optional) TODO
+- Public Oura pages listed in BRAND.md, section 1 (only if the agent can fetch them)
 
 ## Acceptance criteria (the judge scores each from 0 to 2)
-1. TODO. Example: Fits the brand voice described in BRAND.md.
-2. TODO. Example: Every post names a format, a hook and one KPI.
-3. TODO. Example: No claim from the "Claims you must not make" list.
-4. TODO. Example: Specific to this market and audience (it would not work unchanged for a competitor).
+1. Specific to Oura and the Spanish market: it would not work unchanged for Whoop, Samsung or Ultrahuman.
+2. Gives exactly three insights, each with motivation, objection and one campaign implication.
+3. Directly addresses the membership objection with an honest answer and does not hide that the membership is required.
+4. No claim from the "Claims you must not make" list: no diagnosis, no disease or blood pressure claims, no unsourced superlatives.
 5. Facts are sourced or marked (illustrative).
 
 Maximum score: 10.

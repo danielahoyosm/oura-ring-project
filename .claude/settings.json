@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/scan_skill.py *)",
+      "Bash(python3 tools/check_repo.py *)",
+      "Bash(python3 tools/check_repo.py)"
+    ],
+    "deny": [
+      "Bash(git push --force *)",
+      "Bash(rm -rf *)",
+      "Read(./.env)"
+    ]
+  }
+}

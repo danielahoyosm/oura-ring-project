@@ -56,7 +56,7 @@ Open risks: <two or three>
 Check the design against every rule in design-rules.md and every rule in GROUP 3. Report in a short table: rule, pass or fail, where. Fix the fails, then tell the group the team is ready for `/run-campaign <run-name>`.
 
 ## GROUP 3 · Our design rules
-1. Every health-related sentence uses wellness wording (trends, awareness, "talk to your doctor"). The claims-checker agent rejects any text that diagnoses, detects, treats or prevents a condition, or gives blood pressure numbers.
+1. Every health-related sentence uses wellness wording (trends, awareness, "talk to your doctor"). The concept-writer pre-checks every sentence against BRAND.md section 3, and the blind-judge scores claim safety; any text that diagnoses, detects, treats or prevents a condition, or gives blood pressure numbers, fails.
 2. Every channel recommendation and every paid-media figure states its assumption marked (illustrative) and the formula used (for example CPA = spend / purchases; add-to-cart rate = add-to-carts / sessions), plus one named source for any market fact.
 3. Every concept and channel message that mentions price or the membership discloses that the membership is required for most insights. Wording such as "free" or "no subscription" about Oura fails.
 4. The copywriter never sees the budget; the media planner never writes copy. No agent can publish, send or spend, and none marks anything approved.

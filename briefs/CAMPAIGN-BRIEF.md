@@ -10,4 +10,4 @@ Fill this after `brand/BRAND.md`. It can copy from it: the point is to state the
 - Must avoid: Any diagnosis, disease or blood pressure claim; unsourced superlatives; "free" or "no subscription" wording; invented testimonials; real member or health data; TV, out-of-home and paid influencers making health claims.
 - Deadline for the human gate: end of class today
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

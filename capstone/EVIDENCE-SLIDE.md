@@ -13,4 +13,4 @@ Every number comes from a file in the repo.
 
 AI use declaration (syllabus wording) on the slide or in the appendix.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

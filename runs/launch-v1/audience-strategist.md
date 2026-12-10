@@ -50,4 +50,4 @@ Assumptions (illustrative)
 - iPhone vs Android message differences (illustrative); platform compatibility is unconfirmed in the sources fetched.
 - Objections in section 2 are hypotheses to test with the group and with public reviews, not research findings (illustrative).
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

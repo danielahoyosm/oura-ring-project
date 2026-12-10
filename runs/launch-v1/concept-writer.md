@@ -79,4 +79,4 @@ Assumptions (illustrative)
 - "Trends appear over weeks" is a general statement, not a sourced time frame (illustrative).
 - Screens for creative must come from Oura's public pages; the group must check the usage terms first (illustrative).
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

@@ -51,4 +51,4 @@ Known limitation: "concept-writer never sees the budget" is enforced by instruct
 ## 9. Cost note
 Per run: 3 specialist calls plus 1 judge call, about 4 subagent calls, all sonnet. Multi-agent runs use many more tokens than one chat (Anthropic reported about 15 times for its research system), so the team is kept at 3. It is worth it because the separation gives a checkable budget-free creative step and an independent judge.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

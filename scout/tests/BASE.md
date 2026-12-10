@@ -26,4 +26,4 @@
 - BRAND.md (Oura group), accessed 10 December 2026.
 - Oura public pages listed there: ouraring.com and ouraring.com/blog/oura-ring-what-to-know-2026/. These were not re-read for this draft, so treat details beyond BRAND.md as unverified.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

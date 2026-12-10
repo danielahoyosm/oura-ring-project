@@ -14,4 +14,4 @@ Total: 9/10 (90%). Ship rule (at least 70% and no criterion at 0): PASS.
 
 Most important fix: replace the unreliable "about half" sleep statistic with a verified figure from the SEN original and add a dated public source specific to urban professionals aged 28-40 in Spain.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

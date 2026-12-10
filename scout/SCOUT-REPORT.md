@@ -1,6 +1,6 @@
 # SCOUT-REPORT.md · Oura Ring (Spain)
 
-Scouted by: Oura group (names to be added) · Date: 10 December 2026 · Jobs scouted: (1) audience insight, (2) channel plan, (3) creative concepts with claims check
+Scouted by: Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells · Date: 10 December 2026 · Jobs scouted: (1) audience insight, (2) channel plan, (3) creative concepts with claims check
 Fetch method that worked: raw.githubusercontent.com (curl), SKILL.md only. Reference files and evals/ folders were not downloaded.
 Search method that worked: none needed. Candidates taken from seeds.md (default in class); stretch web search not run. Live GitHub API stats (stars, last commit) returned nothing, so maintenance uses the dates in seeds.md (checked 9 December 2026).
 
@@ -44,4 +44,4 @@ S2 (marketing-plan) scored 9 by the judge and 9 by the humans: equal to BASE by 
 
 What we learned about scouting (two lines): A skill that looks more complete only beat plain Claude by 1 to 2 points on our task, and its extra insight was an unproven claim. Blind scoring and a baseline stop us from importing something just because it sounds thorough.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

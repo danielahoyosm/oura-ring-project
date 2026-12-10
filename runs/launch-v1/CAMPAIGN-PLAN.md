@@ -83,4 +83,4 @@ CPA = spend / purchases can be added at read-out once real data exists; no targe
 - Assumptions (illustrative): EUR prices equal US dollar figures; phone-type message differences; objections are hypotheses to test; all KPI targets, budget shares, calendar dates and owner roles; Spanish copy unchecked by a native speaker.
 - Not found: public data on smart-ring ownership, or sleep figures, specific to urban professionals aged 28 to 40 in Spain (both sleep surveys report adult-population figures only).
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

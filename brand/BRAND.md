@@ -39,4 +39,4 @@ Think first, type second. Write this file as a group, from what you already know
 ## 5. What must stay human
 Final approval of every health-related claim and message, and budget allocation. Also partner and influencer selection, and anything that touches member data.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

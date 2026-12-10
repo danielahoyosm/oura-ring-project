@@ -94,4 +94,4 @@ Assumptions (illustrative)
 - Owner roles are proposals; the group names the real people.
 - No platform, retailer or creator is selected; those are human decisions.
 
-Prepared with Claude (Anthropic) agents; reviewed by the Oura group (names to be added).
+Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.

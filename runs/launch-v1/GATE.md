@@ -7,6 +7,11 @@ The three most important fixes before anything is used:
 2. Replace every EUR price with the official Spanish price, and confirm iPhone and Android compatibility on ouraring.com (all current figures are (illustrative)).
 3. A person approves every health-related line, the claim "trends appear over weeks" (check Oura's public guidance on timing), the Spanish copy with a native speaker, and the budget allocation.
 
+Status of the fixes (updated 10 Dec 2026, after the decision):
+1. Sleep statistic: done earlier (SEN and Takeda surveys, see CAMPAIGN-PLAN.md section 2).
+2. Prices and compatibility: partly done. Spanish prices found in press and retail (Ring 5 from EUR 429; membership EUR 5.99 per month, first month free) and iOS 16.0 or later from the App Store; CAMPAIGN-PLAN.md updated. Still open: confirm prices on Oura's own Spanish store, find the annual-plan price in EUR and the minimum Android version.
+3. Human review: the "trends" line was checked against Oura Member Care and reworded to "after about two weeks of use". Still open for people: approve every health-related line, have a native speaker review the Spanish copy, and decide the budget allocation.
+
 Decision: revise
 Decided by: Daniela Hoyos
 

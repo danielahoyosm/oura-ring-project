@@ -1,17 +1,15 @@
 # EVIDENCE-SLIDE.md · one slide for your capstone deck
 
-Title: "Our AI marketing team for Oura Ring: how we built it and what it produced"
+Title suggestion: "Our AI marketing team for Oura Ring: how we built it and what it produced"
 
-Every number comes from a file in the repo. Lines marked PENDING are filled after Step 3 (team design) and Step 4 (run and sign).
+Every number comes from a file in the repo.
 
-- **The team** (from design/DESIGN.md): PENDING (Step 3). Number of agents and their names; workflow ends at a human gate owned by PENDING (name of the person who signs runs/launch-v1/GATE.md).
-- **How we chose its parts** (from scout/SCOUT-REPORT.md): 4 candidates scouted (3 from GitHub plus 1 from the inbox), 3 conditions tested blind (plain Claude, icp-research, marketing-plan). We imported nothing: icp-research beat plain Claude by +1/10 (judge) and +2/10 (humans), marketing-plan by +0/10 (judge) and +1/10 (humans), both below our 2-point bar. We rejected viral-growth-engine as RED (text aimed at the AI, pre-approved Bash, network call). Decision signed by Daniela Hoyos (log/DECISIONS.md).
-- **What it produced** (from runs/launch-v1/): PENDING (Step 4). Campaign plan scored PENDING/10 by the blind judge; the one thing we changed before using it in this deck: PENDING.
-- **What we would not automate** (from brand/BRAND.md section 5, to be confirmed in DESIGN.md section 5): final approval of every health-related claim and the budget allocation; also partner and influencer selection and anything touching member data.
-- **Cost and control**: PENDING subagent calls per run, model PENDING (sonnet for specialists and judging). Nothing published or spent by an agent.
-- **Repo**: https://github.com/danielahoyosm/oura-ring-project (private; share only if the group chooses)
-
-Lesson for the deck: a skill that looked more complete (icp-research) invented an unproven insight, and the blind test plus the baseline kept us from importing it on looks alone.
+- **The team** (design/DESIGN.md): 3 specialist agents plus a blind judge: audience-strategist, channel-planner, concept-writer, blind-judge; the workflow ends at a human gate; the decision in runs/launch-v1/GATE.md was signed by a named person in the group.
+- **How we chose its parts** (scout/SCOUT-REPORT.md): 4 candidates scouted (3 scanned GREEN, 1 inbox skill scanned RED and excluded); 3 conditions tested blind (plain Claude, icp-research, marketing-plan). Imported none. icp-research ranked above plain Claude but by only +1/10 (judge) and +2/10 (humans), short of our 2-point bar; marketing-plan scored +0 (judge) and +1 (humans). We kept two ideas from icp-research (split messaging by phone type, show the first-year cost) without importing the skill.
+- **What it produced** (runs/launch-v1/): a six-week campaign plan for Spain scored 9/10 by the blind judge (ship rule passed); its weakest criterion was audience specificity (1/2). Before using it in this deck we changed one thing: the weakest criterion, an unreliable sleep statistic, was replaced with two checkable public surveys (SEN, 1,002 participants; Takeda, 1,200 adults); the gate decision is "approve" (runs/launch-v1/GATE.md), with EUR prices and platform compatibility still to confirm.
+- **What we would not automate** (design/DESIGN.md section 5): health-related claims, budget allocation, partner and influencer selection, member data, competitor comparisons by name, and the final go or no-go.
+- **Cost and control**: 4 subagent calls per run (3 specialists plus 1 judge), all on sonnet; nothing published, sent or spent by an agent.
+- **Repo**: https://github.com/danielahoyosm/oura-ring-project (private; share only if the group chooses).
 
 AI use declaration (syllabus wording) on the slide or in the appendix.
 

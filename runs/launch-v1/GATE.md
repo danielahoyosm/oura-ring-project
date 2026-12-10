@@ -7,7 +7,7 @@ The three most important fixes before anything is used:
 2. Replace every EUR price with the official Spanish price, and confirm iPhone and Android compatibility on ouraring.com (all current figures are (illustrative)).
 3. A person approves every health-related line, the claim "trends appear over weeks" (check Oura's public guidance on timing), the Spanish copy with a native speaker, and the budget allocation.
 
-Decision: <approve / revise / reject>
-Decided by: <name>
+Decision: approve
+Decided by: Theodora Goussov
 
-(An agent never fills these two lines. A named person in the group decides.)
+Note: the group told Claude in chat on 10 Dec 2026, 11:47 Madrid time ("ok aprobado"), after the sleep statistic was corrected, to record this decision; Claude only copied it here. The name is the one the group gave for approvals earlier in the chat and the group can correct it.

@@ -16,3 +16,5 @@ Decision: revise
 Decided by: Daniela Hoyos
 
 Note: Daniela Hoyos is the brand owner of Group 6 and signs the gate. An earlier version of this file recorded "approve" by Theodora Goussov (driver), copied by Claude from a chat message at 11:47 Madrid time. On 10 Dec 2026 (about 12:05 Madrid time) the brand owner replaced it with "revise": the plan scored 9/10 and passes the ship rule, but the fixes above (EUR prices, iPhone/Android compatibility, human review of health claims) must be done before the plan is used.
+
+Update 13 Dec 2026: minimum Android version found on Oura's Spanish help page (group screenshot): Android 11 or later with Google Play services, Bluetooth 5.0; iOS 16 or later. The Android item is closed (recorded in brand/BRAND.md).

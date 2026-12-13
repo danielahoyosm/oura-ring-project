@@ -14,3 +14,5 @@ Decision: revise
 Decided by: Daniela Hoyos
 
 Note: Daniela Hoyos (brand owner of Group 6) typed "revise" in the chat on 13 Dec 2026 at 16:26 Madrid time; Claude only copied it here. The plan scores 8/10 and passes the ship rule; the three fixes above stay open and are presented as pending. This is the current gate decision and supersedes the launch-v2 gate (also "revise").
+
+Update 13 Dec 2026: French and UK prices were checked by the group on Oura's official stores and the minimum Android version (Android 11 or later, Bluetooth 5.0) was found on Oura's Spanish help page; both are recorded in brand/BRAND.md.

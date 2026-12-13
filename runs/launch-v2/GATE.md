@@ -8,7 +8,7 @@ The three most important fixes before anything is used:
 2. Make the differentiation hold against Whoop (subscription-only) and add playful, human voice in owned captions and emails.
 3. Add dated public evidence for Spain, France and the UK, or label the market-level insights as unvalidated.
 
-Open items for people (not decided by any agent): baseline and final +15% target; check France and UK prices on Oura's own stores; Oura approval and contract check for the Coco Gauff photo in MOVE; native-speaker review of ES, FR and EN copy; approval of every health-related line; budget allocation; minimum Android version.
+Open items for people (not decided by any agent): baseline and final +15% target; check France and UK prices on Oura's own stores; the Coco Gauff photo in MOVE stays a university concept mock-up, never published, no Oura permission sought (Daniela Hoyos, 13 Dec 2026); native-speaker review of ES, FR and EN copy; approval of every health-related line; budget allocation; minimum Android version.
 
 Decision: revise
 Decided by: Daniela Hoyos

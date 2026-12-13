@@ -9,7 +9,7 @@ The three most important fixes before anything is used:
 
 Status of the fixes (updated 10 Dec 2026, after the decision):
 1. Sleep statistic: done earlier (SEN and Takeda surveys, see CAMPAIGN-PLAN.md section 2).
-2. Prices and compatibility: partly done. Spanish prices found in press and retail (Ring 5 from EUR 429; membership EUR 5.99 per month, first month free) and iOS 16.0 or later from the App Store; CAMPAIGN-PLAN.md updated. Still open: confirm prices on Oura's own Spanish store, find the annual-plan price in EUR and the minimum Android version.
+2. Prices and compatibility: partly done. Spanish prices found in press and retail (Ring 5 from EUR 429; membership EUR 5.99 per month, first month free) and iOS 16.0 or later from the App Store; CAMPAIGN-PLAN.md updated. Update 13 Dec 2026: ring prices confirmed on Oura's Spanish store by the group (EUR 429 for Silver and Black, EUR 529 for the other four finishes). Still open: the membership price in EUR on Oura's own site (monthly and annual) and the minimum Android version.
 3. Human review: the "trends" line was checked against Oura Member Care and reworded to "after about two weeks of use". Still open for people: approve every health-related line, have a native speaker review the Spanish copy, and decide the budget allocation.
 
 Decision: revise

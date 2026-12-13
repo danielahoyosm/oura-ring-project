@@ -1,13 +1,13 @@
 # CAMPAIGN-BRIEF.md · the real campaign your agent team will design
 
-Fill this after `brand/BRAND.md`. It can copy from it: the point is to state the job the team must do in this run.
+Aligned on 13 December 2026 with the capstone team distribution document. Run `launch-v1` (Spain, professionals aged 28 to 40, consideration) stays in the repo as the pilot; this brief is for `launch-v2`.
 
-- Run name (short, no spaces, for example `launch-v1`): launch-v1
-- What the team must deliver: a digital campaign plan for Oura Ring in Spain with: campaign idea and key message, audience and insight, channel plan with budget split, content or creative concepts per channel, a 6-week calendar, KPIs with formulas and targets, and the main risks.
-- Objective and audience: Consideration. Move sleep-curious urban professionals aged 28 to 40 in Spain towards choosing Oura Ring 5, despite rivals with no subscription.
-- Budget: EUR 100,000 to 150,000 over six weeks (illustrative).
-- Mandatories: Membership transparency in every piece (membership needed for most insights; price marked `(illustrative)` for Spain). Wellness wording only. One KPI with formula and an `(illustrative)` target per channel. A Sources list.
-- Must avoid: Any diagnosis, disease or blood pressure claim; unsourced superlatives; "free" or "no subscription" wording; invented testimonials; real member or health data; TV, out-of-home and paid influencers making health claims.
-- Deadline for the human gate: end of class today
+- Run name (short, no spaces, for example `launch-v1`): launch-v2
+- What the team must deliver: a digital campaign plan for Oura Ring 5 in Spain, France and the UK with: campaign idea and key message ("From subscription barrier to reason to buy"), audience and insight, channel plan with budget split by market, content or creative concepts per channel in Spanish, French and English, an eight-week calendar, KPIs with formulas and targets, how the +15% objective would be measured against a baseline, and the main risks.
+- Objective and audience: Sales. Increase Oura Ring 5 sales among women aged 25 to 35 in Spain, France and the UK by 15% versus baseline sales over an eight-week campaign, by turning the membership subscription from a purchase barrier into a compelling value proposition. The 15% is a proposed target `(illustrative)`; the baseline is not known and must be confirmed by people.
+- Budget: EUR 100,000 to 150,000 across the three markets over eight weeks (illustrative).
+- Mandatories: Membership transparency in every piece (membership needed for most insights; prices as stated in BRAND.md (Spain confirmed; France per the group; UK from secondary sources, to be checked)). Wellness wording only. One KPI with formula and an `(illustrative)` target per channel. A Sources list. The plan must use the three finished social posts as given assets and not redesign them: MOVE (recovery, official Oura x Coco Gauff photo reframed to 4:5, copy "Recovery is part of the game."), KNOW (useful data, AI-generated, copy "Apparently, gossiping isn't a recovery activity.") and LIVE (a "day in my life" carousel of 5 frames showing hands and details, AI-generated; frame 1 is the morning moment of checking last night's sleep in the app; copy "A day in my life with Oura."). The membership message must be carried by LIVE and by the surrounding channels, because MOVE and KNOW are brand posts.
+- Must avoid: Any diagnosis, disease or blood pressure claim; unsourced superlatives; "free" or "no subscription" wording; invented testimonials; real member or health data; an AI-generated likeness of a real person; TV, out-of-home and paid influencers making health claims.
+- Deadline for the human gate: Monday 14 December 2026, before the 20:00 submission
 
 Prepared with Claude (Anthropic) agents; reviewed by Theodora Goussov, Daniela Hoyos, Pamela Alexa Li, Kenza Mouline, Leonardo Vergani and Mia Beatrice Wells.
